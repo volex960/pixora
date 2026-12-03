@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>PIXORA — آلاف الألعاب المجانية تلعب فورًا</title>
+<meta name="description" content="PIXORA: بوابة ألعاب مجانية بالمئات، ألعاب ثلاثية الأبعاد وأركيد وألغاز وسباق، تلعب على طول من غير تحميل ومن غير تسجيل.">
+<meta name="theme-color" content="#06070c">
+<meta property="og:title" content="PIXORA — آلاف الألعاب المجانية">
+<meta property="og:description" content="ألعاب مجانية تلعب فورًا على الموبايل والكمبيوتر. ثلاثية الأبعاد، أركيد، ألغاز، سباق وأكتر.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="logo.svg">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="#/" aria-label="PIXORA">
+      <svg viewBox="0 0 512 512" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#8b5cff"/><stop offset=".55" stop-color="#5b7cff"/><stop offset="1" stop-color="#22d3ee"/>
+          </linearGradient>
+        </defs>
+        <rect x="16" y="16" width="480" height="480" rx="132" fill="url(#lg1)" opacity=".18"/>
+        <rect x="16" y="16" width="480" height="480" rx="132" fill="none" stroke="url(#lg1)" stroke-width="12"/>
+        <path d="M314 150 L314 362 L202 256 Z" fill="#fff"/>
+        <g fill="#fff">
+          <rect x="122" y="150" width="34" height="34" rx="8"/>
+          <rect x="122" y="239" width="34" height="34" rx="8" opacity=".55"/>
+          <rect x="122" y="328" width="34" height="34" rx="8" opacity=".28"/>
+        </g>
+      </svg>
+      <span class="brand-name">PIXORA</span>
+    </a>
+
+    <div class="search">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+      <input id="q" type="search" autocomplete="off" aria-label="بحث">
+    </div>
+
+    <div class="head-actions">
+      <a class="icon-btn fav" href="#/favorites" aria-label="المفضلة">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l8.8 8.8 8.8-8.8a5.5 5.5 0 0 0 0-7.8z"/></svg>
+      </a>
+      <button class="icon-btn lang-btn" id="langBtn" aria-label="Language"><b id="langNow">EN</b></button>
+    </div>
+  </div>
+</header>
+
+<main id="app" class="wrap"></main>
+
+<footer class="site-footer">
+  <div class="wrap foot-in">
+    <div>
+      <div class="foot-brand">
+        <svg viewBox="0 0 512 512" aria-hidden="true">
+          <rect x="16" y="16" width="480" height="480" rx="132" fill="none" stroke="#7c5cff" stroke-width="26"/>
+          <path d="M314 150 L314 362 L202 256 Z" fill="#22d3ee"/>
+        </svg>
+        PIXORA
+      </div>
+      <p class="foot-note" id="footNote"></p>
+    </div>
+    <div class="foot-links">
+      <a href="#/" data-t="home">الرئيسية</a>
+      <a href="#/favorites" data-t="favorites">المفضلة</a>
+      <a href="#/recent" data-t="recent">آخر ما لعبت</a>
+      <a href="admin.html" data-t="admin">لوحة التحكم</a>
+    </div>
+  </div>
+</footer>
+
+<nav class="tabbar" id="tabbar">
+  <a href="#/" data-tab="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V21H3z"/></svg><span data-t="home">الرئيسية</span></a>
+  <a href="#/cats" data-tab="cats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg><span data-t="cats">الأقسام</span></a>
+  <a href="#/favorites" data-tab="favorites"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l8.8 8.8 8.8-8.8a5.5 5.5 0 0 0 0-7.8z"/></svg><span data-t="favorites">المفضلة</span></a>
+  <a href="#/recent" data-tab="recent"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span data-t="recent">آخر ما لعبت</span></a>
+</nav>
+
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
