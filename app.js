@@ -193,7 +193,7 @@
     GAMES = applyOverrides(raw);
     BY_ID = new Map(GAMES.map(g => [g.i, g]));
     READY = true;
-    return cat;
+    return { games: GAMES };
   }
 
   /* ---------- views ---------- */
