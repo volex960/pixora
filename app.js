@@ -94,6 +94,13 @@
     clearTimeout(el._t); el._t = setTimeout(() => el.classList.remove("show"), 1800);
   }
   function fmt(n) { return Number(n || 0).toLocaleString("en-US"); }
+  function trimText(s, n) {
+    s = String(s || "").trim();
+    if (s.length <= n) return s;
+    const cut = s.slice(0, n);
+    const i = cut.lastIndexOf(" ");
+    return (i > n * 0.6 ? cut.slice(0, i) : cut).replace(/[\s,;:.]+$/, "") + "…";
+  }
   function thumb(g) {
     return g.h || "data:image/svg+xml;charset=utf-8," + encodeURIComponent(
       '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4 3"><rect width="4" height="3" fill="#12151f"/></svg>');
@@ -214,7 +221,7 @@
       <div class="hero-body">
         <span class="hero-tag">★ ${esc(T().featured)}</span>
         <h1>${esc(hero.t)}</h1>
-        <p>${esc(hero.d || T().tapToPlay)}</p>
+        <p>${esc(trimText(hero.d, 180) || T().tapToPlay)}</p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="#/game/${encodeURIComponent(hero.i)}">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>${esc(T().play)}
